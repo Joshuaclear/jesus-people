@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<rect width="1200" height="750" fill="#f3e8cf"/>
+<circle cx="120" cy="105" r="46" fill="#f2b63c"/>
+<path d="M0,300 L240,225 L470,285 L700,215 L950,280 L1200,225 L1200,750 L0,750 Z" fill="#8aa586"/>
+<path d="M0,430 L1200,400 L1200,750 L0,750 Z" fill="#5d8266"/>
+<path d="M760,750 C820,660 900,640 960,560 C1010,495 1090,470 1200,462 L1200,750 Z" fill="#7fb0c9"/>
+<path d="M800,720 C860,650 930,628 985,560" stroke="#fdfcf8" stroke-width="6" fill="none" opacity="0.55"/>
+<path d="M920,700 C970,640 1020,610 1060,545" stroke="#fdfcf8" stroke-width="5" fill="none" opacity="0.45"/>
+<g>
+<rect x="150" y="430" width="300" height="170" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>
+<polygon points="128,430 300,338 472,430" fill="#5b4632"/>
+<rect x="272" y="252" width="56" height="96" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>
+<polygon points="258,252 300,206 342,252" fill="#5b4632"/>
+<rect x="295" y="158" width="10" height="52" fill="#1a1a1a"/>
+<rect x="278" y="176" width="44" height="10" fill="#1a1a1a"/>
+<rect x="196" y="478" width="52" height="76" fill="#fdfcf8" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="352" y="478" width="52" height="76" fill="#fdfcf8" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="276" y="508" width="48" height="92" fill="#5b4632"/>
+<rect x="228" y="612" width="144" height="66" rx="8" fill="#9a9a92" stroke="#1a1a1a" stroke-width="3"/>
+<text x="300" y="660" font-family="Georgia, 'Liberation Serif', serif" font-size="40" fill="#1a1a1a" text-anchor="middle" font-weight="bold">1819</text>
+</g>
+<g>
+<rect x="700" y="440" width="290" height="160" fill="#a8503c" stroke="#1a1a1a" stroke-width="4"/>
+<polygon points="678,440 845,352 1012,440" fill="#3f3a36"/>
+<rect x="818" y="268" width="54" height="92" fill="#a8503c" stroke="#1a1a1a" stroke-width="4"/>
+<polygon points="804,268 845,224 886,268" fill="#3f3a36"/>
+<rect x="840" y="176" width="10" height="52" fill="#1a1a1a"/>
+<rect x="823" y="194" width="44" height="10" fill="#1a1a1a"/>
+<rect x="742" y="486" width="50" height="72" fill="#fdfcf8" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="898" y="486" width="50" height="72" fill="#fdfcf8" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="821" y="514" width="48" height="86" fill="#3f3a36"/>
+<rect x="773" y="612" width="144" height="66" rx="8" fill="#9a9a92" stroke="#1a1a1a" stroke-width="3"/>
+<text x="845" y="660" font-family="Georgia, 'Liberation Serif', serif" font-size="40" fill="#1a1a1a" text-anchor="middle" font-weight="bold">1819</text>
+</g>
+<text x="600" y="72" font-family="Georgia, 'Liberation Serif', serif" font-size="34" fill="#1a1a1a" text-anchor="middle" letter-spacing="2">TWO CHURCHES &#183; ONE BIRTH YEAR</text>
+</svg>
