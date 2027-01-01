@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<defs>
+<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#232946"/><stop offset="0.6" stop-color="#3c4470"/><stop offset="1" stop-color="#6b5b7a"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="750" fill="url(#dusk)"/>
+<g fill="#fdfcf8">
+<circle cx="120" cy="90" r="3"/><circle cx="300" cy="150" r="2.4"/><circle cx="480" cy="70" r="2.8"/>
+<circle cx="700" cy="120" r="2.2"/><circle cx="880" cy="60" r="3"/><circle cx="1050" cy="150" r="2.4"/>
+<circle cx="180" cy="230" r="2.2"/><circle cx="980" cy="250" r="2.6"/><circle cx="560" cy="180" r="2"/>
+<circle cx="60" cy="330" r="2.2"/><circle cx="1140" cy="330" r="2.2"/><circle cx="390" cy="270" r="2"/>
+</g>
+<circle cx="1030" cy="120" r="34" fill="#e8e4d2"/>
+<circle cx="1014" cy="108" r="30" fill="#3c4470" opacity="0.35"/>
+<polygon points="588,238 1200,120 1200,330" fill="#f5c542" opacity="0.28"/>
+<path d="M0,560 L300,500 L620,545 L900,505 L1200,548 L1200,750 L0,750 Z" fill="#14182c"/>
+<path d="M430,750 C500,660 540,620 585,560 L640,560 C590,640 560,690 540,750 Z" fill="#d9c9a3" opacity="0.5"/>
+<g>
+<polygon points="520,560 545,330 615,330 640,560" fill="#fdfcf8"/>
+<polygon points="532,470 628,470 621,408 539,408" fill="#b91c1c"/>
+<polygon points="540,352 620,352 615,330 545,330" fill="#b91c1c"/>
+<rect x="540" y="288" width="80" height="44" fill="#1a1a1a"/>
+<rect x="556" y="296" width="48" height="28" fill="#f5c542"/>
+<rect x="528" y="276" width="104" height="12" fill="#1a1a1a"/>
+<polygon points="544,276 616,276 580,238" fill="#1a1a1a"/>
+<rect x="562" y="500" width="36" height="60" fill="#14182c"/>
+</g>
+<g>
+<rect x="676" y="512" width="120" height="62" fill="#232946" stroke="#0e1120" stroke-width="3"/>
+<polygon points="664,512 736,474 808,512" fill="#0e1120"/>
+<rect x="722" y="534" width="28" height="40" fill="#f5c542"/>
+</g>
+<text x="600" y="706" font-family="Georgia, 'Liberation Serif', serif" font-size="36" fill="#fdfcf8" text-anchor="middle" letter-spacing="4">SATURDAYS &#183; 6:00 PM</text>
+</svg>
